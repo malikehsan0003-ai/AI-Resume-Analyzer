@@ -4,6 +4,7 @@
 
 **Instant ATS Scoring • Missing Keyword Matrix • Before → After Bullet Rewrites • Best-Fit Job Recommendations + 1-Click Apply**
 
+[![Try Live Demo](https://img.shields.io/badge/Try%20Live%20Demo-059669?style=for-the-badge&logo=render&logoColor=white)](https://resumepulse-ai-fw5l.onrender.com)
 [![Order on Fiverr](https://img.shields.io/badge/Get%20Full%20Source%20Code%20%2F%20Order%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/ehsancodes/build-an-ai-resume-analyzer-and-job-matcher-web-app)
 [![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](#tech-stack)
 [![Google Gemini AI](https://img.shields.io/badge/Google%20Gemini-AI%20%2B%20Offline%20ATS-4285F4?style=for-the-badge&logo=google&logoColor=white)](#key-features)
@@ -16,11 +17,10 @@
 
 ---
 
-## Get This Full-Stack App (Ready to Launch or Customize)
+## Try Live Demo & Get Full Source Code
 
-Want the **complete, clean, production-ready source code**, custom branding for your business/agency, or live cloud deployment?
-
-👉 **[Order Now on Fiverr — Starting at $20](https://www.fiverr.com/ehsancodes/build-an-ai-resume-analyzer-and-job-matcher-web-app)**
+- 🚀 **Live Demo:** https://resumepulse-ai-fw5l.onrender.com *(Free interactive demo — upload a PDF/DOCX/TXT resume or click any 1-click sample!)*
+- 🛒 **Order Full Source Code / Custom Setup on Fiverr:** **[Order Now on Fiverr — Starting at $20](https://www.fiverr.com/ehsancodes/build-an-ai-resume-analyzer-and-job-matcher-web-app)**
 
 | Package | Price | What You Get | Delivery |
 | :--- | :---: | :--- | :---: |
